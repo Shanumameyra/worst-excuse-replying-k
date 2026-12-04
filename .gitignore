@@ -1,0 +1,7 @@
+NOTES.md
+api-check*.json
+kit.tar.gz
+*-kit/
+transcripts.tar.gz
+output/
+__pycache__/
